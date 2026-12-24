@@ -48,7 +48,8 @@
         "access": "public"
     },
     "devDependencies": {
-        "rimraf": "^5.0.5"
+        "rimraf": "^5.0.5",
+        "viem": "~2.38.2"
     },
     "peerDependencies": {
         "@relayprotocol/relay-sdk": "workspace:*",
