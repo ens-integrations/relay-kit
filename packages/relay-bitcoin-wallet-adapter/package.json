@@ -48,7 +48,8 @@
         "access": "public"
     },
     "devDependencies": {
-        "rimraf": "^5.0.5"
+        "rimraf": "^5.0.5",
+        "viem": "~2.38.2"
     },
     "dependencies": {
         "@bitcoinerlab/secp256k1": "1.2.0",
